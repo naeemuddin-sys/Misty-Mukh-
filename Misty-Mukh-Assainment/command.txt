@@ -1,0 +1,184 @@
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/naeemuddin-sys/Misty-Mukh-Assainment.git
+git push -u origin main
+
+
+
+
+
+
+/* Section */
+
+.product-section {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Product Card */
+
+.product-card {
+    width: 100%;
+    max-width: 280px;
+    background-color: #ffffff;
+    border: 1px solid #ffdfd1;
+    border-radius: 12px;
+    padding: 25px 22px 30px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(253, 110, 10, 0.06);
+    transition: 0.3s ease;
+}
+
+
+
+/* Product Image */
+
+
+.product-image {
+    width: 100%;
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.doi-image {
+    width: 200px;
+    height: 170px;
+}
+
+/* Product Content */
+
+.product-content h2 {
+    font-size: 23px;
+    font-weight: 700;
+    color: #181818;
+    margin: 12px 0;
+}
+
+.product-content p {
+    font-size: 16px;
+    color: #777777;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.product-content h3 {
+    font-size: 23px;
+    font-weight: 700;
+    color: #ff6900;
+    margin-bottom: 18px;
+}
+
+/* Order Button */
+
+.order-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: white;
+    color: #ff6900;
+    border: 2px solid #ff6900;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 19px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.order-btn:hover {
+    background-color: #ff6900;
+    color: white;
+}
+
+
+
+
+
+
+
+/* @media screen and (max-width: 992px) {
+
+    .container {
+        max-width: 90%;
+    }
+
+    .nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .banner-content h2 {
+        font-size: 40px;
+    }
+
+    .header-container {
+        background-size: 70px, 650px;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+
+    .banner {
+        flex-direction: column;
+        padding: 40px 0;
+    }
+
+    .banner-content,
+    .banner-hero {
+        width: 100%;
+    }
+
+    .banner-content h2 {
+        font-size: 35px;
+        line-height: 1.4;
+    }
+
+    .banner-content p {
+        font-size: 16px;
+    }
+
+    .banner-hero {
+        margin-top: 25px;
+    }
+
+    .header-container {
+        background-size: 50px, 400px;
+    }
+
+}
+
+
+@media screen and (max-width: 480px) {
+
+    .logo h1 {
+        font-size: 24px;
+    }
+
+    .menu {
+        gap: 10px;
+    }
+
+    .menu li a {
+        font-size: 14px;
+    }
+
+    .banner-content h2 {
+        font-size: 30px;
+    }
+
+    .btn2 {
+        flex-direction: column;
+    }
+
+} */
